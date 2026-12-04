@@ -16,7 +16,8 @@
     "lint": "turbo run lint",
     "web": "pnpm --filter @particle/web dev",
     "runtime": "pnpm --filter @particle/runtime dev",
-    "agent": "pnpm --filter @particle/agent start"
+    "agent": "pnpm --filter @particle/agent start",
+    "stop": "node scripts/stop.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",

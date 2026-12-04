@@ -58,6 +58,9 @@ Internal packages ship raw TypeScript (no build step) and are consumed via
 - Web dev: `pnpm web` (http://localhost:3000)
 - Runtime dev: `pnpm runtime`
 - E2E: `pnpm test:e2e`
+- Stop everything this repo started: `pnpm stop`. The gate frees 3000 and 8787 on the way in and
+  nothing frees them on the way out, so a run leaves a runtime, a dev server and a file-watching
+  agent behind. Run it when you are done rather than leaving them for the next `spawn EPERM`.
 
 ## Conventions
 

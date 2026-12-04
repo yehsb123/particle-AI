@@ -82,6 +82,7 @@ pnpm install
 pnpm test          # 유닛/통합 테스트
 pnpm web           # http://localhost:3000 (다른 포트: pnpm --filter @particle/web start -- -p 4000)
 pnpm runtime       # http://localhost:8787 (connected 모드용 백엔드 런타임)
+pnpm stop          # 이 레포가 띄운 3000, 8787, 에이전트, compose DB 를 끔
 ```
 
 API 키가 필요 없습니다. 기본은 결정론적 mock 프로바이더입니다.

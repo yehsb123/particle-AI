@@ -66,6 +66,7 @@ is the limitation `DESIGN_V2.md` sets out to remove.
 pnpm install
 pnpm test          # all unit/integration suites (~2 min)
 pnpm dev           # web (3000) + runtime (8787) together — or `pnpm web` / `pnpm runtime` separately
+pnpm stop          # stop what this repo started: 3000, 8787, the agent, the compose database
 ```
 
 Ports and settings come from env (`PORT`, `DM_PORT`, …) and are passed through turbo, so
